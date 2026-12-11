@@ -1,4 +1,4 @@
-### Hi there 👋 I'm Mouxritsa
+### Hi there 👋 I'm Konstantinos ( Mouxritsa )
 
 DIY and Home Assistant enthusiast, building custom hardware, smart home automations, and Lovelace cards.
 
