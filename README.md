@@ -22,8 +22,8 @@ DIY and Home Assistant enthusiast, building custom hardware, smart home automati
 ---
 
 ### ☕ Support My Work
-- **Every contribution, big or small, is precious and encourages me to continue this open source adventure.
-- **Thank you to everyone who supports my work! 🙏
+- Every contribution, big or small, is precious and encourages me to continue this open source adventure.
+- Thank you to everyone who supports my work! 🙏
 
 [![Revolut](https://img.shields.io/badge/Revolut-191C1F?style=for-the-badge&logo=revolut&logoColor=white)](https://revolut.me/konstab2pm)
 
