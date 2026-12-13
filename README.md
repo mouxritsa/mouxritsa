@@ -26,4 +26,4 @@ If you like my projects and want to support my open-source work:
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/mouxritsa)
 [![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=B6RDPBMTTTT5L)
-[![Revolut](https://img.shields.io/badge/Revolut-0075EB?style=for-the-badge&logo=revolut&logoColor=white)](https://revolut.me/konstab2pm)
+[![Revolut](https://img.shields.io/badge/Revolut-191C1F?style=for-the-badge&logo=revolut&logoColor=white)](https://revolut.me/konstab2pm)
