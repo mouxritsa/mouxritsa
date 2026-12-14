@@ -17,7 +17,10 @@ DIY and Home Assistant enthusiast, building custom hardware, smart home automati
 - **Development:** JavaScript, Lovelace custom cards
 
 ### 📺 Watch My Videos 
+- New Videos
+- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tapvze62S1A) GR Hestia Flow Card Ver 1.0.0
 - [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/GHRnvWqrUoY) GR Hestia Flow Card
+  
 
 ---
 
