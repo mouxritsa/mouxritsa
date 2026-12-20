@@ -20,7 +20,7 @@ DIY and Home Assistant enthusiast, building custom hardware, smart home automati
 - New Videos
 - [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/GHRnvWqrUoY) GR Hestia Flow Card
 - [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tapvze62S1A) GR Hestia Flow Card Ver 1.0.0
-- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/shorts/wvJQMqWMXtI) Hestia Flow Card Ver 1.0.1
+- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/shorts/wvJQMqWMXtI) GR Hestia Flow Card Ver 1.0.1
 
   
 
