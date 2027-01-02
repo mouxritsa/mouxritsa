@@ -16,7 +16,7 @@ DIY and Home Assistant enthusiast, building custom hardware, smart home automati
 - **Fabrication:** 3D Printing (PETG), custom wiring & power distribution
 - **Development:** JavaScript, Lovelace custom cards
 
-### 📺 Watch My Videos 
+### 📺 Watch My Videos 🏠 **[Hestia Flow Card](https://github.com/mouxritsa/Hestia-Flow-Card)**
 - New Videos & Text
   
 - UpDate V1.2.100 fix for the purchase history
