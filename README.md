@@ -18,7 +18,7 @@ DIY and Home Assistant enthusiast, building custom hardware, smart home automati
 
 ### 📺 Watch My Videos 
 - New Videos & Text
-- 
+  
 - UpDate V1.2.100 fix for the purchase history
 - [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=CDTWVax-__Y) GR EN Hestia Flow Card v.1.2.0
 - [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=qNApKK58_TQ) GR EN Text Make Your Old Oil Boiler Smart: ESP32, Relays & Hestia Flow Card v1.1.0
